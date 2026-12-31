@@ -14,6 +14,19 @@ Z hľadiska systematiky ide o verejnoprávnu platbu, ktorá je viazaná na stave
 
 Zákon upravuje celý „životný cyklus“ poplatku: zavedenie všeobecne záväzným nariadením (§ 2, § 7), predmet a vyňatia (§ 3), vznik a zánik poplatkovej povinnosti (§ 4), osobu poplatníka (§ 5), základ, sadzbu, inflačný koeficient a výpočet (§ 6 až § 8), vyrubenie a splatnosť (§ 9), vrátenie (§ 10), použitie výnosu (§ 11) a správu (§ 12). Procesné otázky, ktoré zákon neupravuje osobitne, sa riadia daňovým poriadkom (§ 12 ods. 3).
 
+
+<a name="jud-sk-055117cdc12af1fe5d77"></a>
+
+**Judikatúra — § 1**
+
+[Správny súd v Bratislave · BA-5S/10/2021 · 2026-05-14 · ECLI:SK:SPSBA:2026:1021200067.2](judikatura/986f3dd52a5f92aeaa61cf05.md)
+
+**Relevantné odôvodnenie**
+
+> Poplatok za rozvoj má teda fakultatívny charakter, obec ho môže a nemusí zaviesť, zavádza a ustanovuje ho však vždy všeobecne záväzným nariadením na svojom území (§ 1, § 2 zákona č. 447/2015 Z. z.).
+
+**Význam pre ustanovenie** — Súd z § 1 a § 2 vyvodil, že obec môže rozhodnúť, či poplatok za rozvoj zavedie. Ak ho zavedie, musí tak urobiť všeobecne záväzným nariadením.
+
 ### § 2
 
 **Znenie predpisu:**
